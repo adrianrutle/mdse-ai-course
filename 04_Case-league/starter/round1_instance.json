@@ -1,0 +1,1006 @@
+{
+ "model": "Round1",
+ "note": "Football case, round 1. Contains constraint violations on purpose (Lab 5).",
+ "objects": [
+  {
+   "id": "bundesliga",
+   "class": "League",
+   "name": "Bundesliga",
+   "season": "2026/27",
+   "rounds": 34
+  },
+  {
+   "id": "e1",
+   "class": "Goal",
+   "minute": 12,
+   "ownGoal": false
+  },
+  {
+   "id": "e2",
+   "class": "Goal",
+   "minute": 55,
+   "ownGoal": false
+  },
+  {
+   "id": "e3",
+   "class": "Goal",
+   "minute": 78,
+   "ownGoal": false
+  },
+  {
+   "id": "e4",
+   "class": "Card",
+   "minute": 130,
+   "color": "YELLOW"
+  },
+  {
+   "id": "h96",
+   "class": "Club",
+   "name": "Hannover 96",
+   "city": "Hannover"
+  },
+  {
+   "id": "h96_p1",
+   "class": "Player",
+   "name": "H96 Player 1",
+   "birthYear": 1996,
+   "position": "GK"
+  },
+  {
+   "id": "h96_p10",
+   "class": "Player",
+   "name": "H96 Player 10",
+   "birthYear": 1995,
+   "position": "MF"
+  },
+  {
+   "id": "h96_p11",
+   "class": "Player",
+   "name": "H96 Player 11",
+   "birthYear": 1996,
+   "position": "MF"
+  },
+  {
+   "id": "h96_p12",
+   "class": "Player",
+   "name": "H96 Player 12",
+   "birthYear": 1997,
+   "position": "FW"
+  },
+  {
+   "id": "h96_p13",
+   "class": "Player",
+   "name": "H96 Player 13",
+   "birthYear": 1998,
+   "position": "FW"
+  },
+  {
+   "id": "h96_p14",
+   "class": "Player",
+   "name": "H96 Player 14",
+   "birthYear": 1999,
+   "position": "FW"
+  },
+  {
+   "id": "h96_p2",
+   "class": "Player",
+   "name": "H96 Player 2",
+   "birthYear": 1997,
+   "position": "DF"
+  },
+  {
+   "id": "h96_p3",
+   "class": "Player",
+   "name": "H96 Player 3",
+   "birthYear": 1998,
+   "position": "DF"
+  },
+  {
+   "id": "h96_p4",
+   "class": "Player",
+   "name": "H96 Player 4",
+   "birthYear": 1999,
+   "position": "DF"
+  },
+  {
+   "id": "h96_p5",
+   "class": "Player",
+   "name": "H96 Player 5",
+   "birthYear": 2000,
+   "position": "DF"
+  },
+  {
+   "id": "h96_p6",
+   "class": "Player",
+   "name": "H96 Player 6",
+   "birthYear": 2001,
+   "position": "DF"
+  },
+  {
+   "id": "h96_p7",
+   "class": "Player",
+   "name": "H96 Player 7",
+   "birthYear": 2002,
+   "position": "MF"
+  },
+  {
+   "id": "h96_p8",
+   "class": "Player",
+   "name": "H96 Player 8",
+   "birthYear": 2003,
+   "position": "MF"
+  },
+  {
+   "id": "h96_p9",
+   "class": "Player",
+   "name": "H96 Player 9",
+   "birthYear": 2004,
+   "position": "MF"
+  },
+  {
+   "id": "h96_r1",
+   "class": "Registration",
+   "shirtNumber": 1
+  },
+  {
+   "id": "h96_r10",
+   "class": "Registration",
+   "shirtNumber": 10
+  },
+  {
+   "id": "h96_r11",
+   "class": "Registration",
+   "shirtNumber": 11
+  },
+  {
+   "id": "h96_r12",
+   "class": "Registration",
+   "shirtNumber": 12
+  },
+  {
+   "id": "h96_r13",
+   "class": "Registration",
+   "shirtNumber": 13
+  },
+  {
+   "id": "h96_r14",
+   "class": "Registration",
+   "shirtNumber": 14
+  },
+  {
+   "id": "h96_r2",
+   "class": "Registration",
+   "shirtNumber": 2
+  },
+  {
+   "id": "h96_r3",
+   "class": "Registration",
+   "shirtNumber": 3
+  },
+  {
+   "id": "h96_r4",
+   "class": "Registration",
+   "shirtNumber": 4
+  },
+  {
+   "id": "h96_r5",
+   "class": "Registration",
+   "shirtNumber": 5
+  },
+  {
+   "id": "h96_r6",
+   "class": "Registration",
+   "shirtNumber": 6
+  },
+  {
+   "id": "h96_r7",
+   "class": "Registration",
+   "shirtNumber": 7
+  },
+  {
+   "id": "h96_r8",
+   "class": "Registration",
+   "shirtNumber": 8
+  },
+  {
+   "id": "h96_r9",
+   "class": "Registration",
+   "shirtNumber": 9
+  },
+  {
+   "id": "hsv",
+   "class": "Club",
+   "name": "Hamburger SV",
+   "city": "Hamburg"
+  },
+  {
+   "id": "hsv_gk2",
+   "class": "Player",
+   "name": "HSV Keeper 2",
+   "birthYear": 2001,
+   "position": "GK"
+  },
+  {
+   "id": "hsv_p1",
+   "class": "Player",
+   "name": "HSV Player 1",
+   "birthYear": 1996,
+   "position": "GK"
+  },
+  {
+   "id": "hsv_p10",
+   "class": "Player",
+   "name": "HSV Player 10",
+   "birthYear": 1995,
+   "position": "MF"
+  },
+  {
+   "id": "hsv_p11",
+   "class": "Player",
+   "name": "HSV Player 11",
+   "birthYear": 1996,
+   "position": "MF"
+  },
+  {
+   "id": "hsv_p12",
+   "class": "Player",
+   "name": "HSV Player 12",
+   "birthYear": 1997,
+   "position": "FW"
+  },
+  {
+   "id": "hsv_p13",
+   "class": "Player",
+   "name": "HSV Player 13",
+   "birthYear": 1998,
+   "position": "FW"
+  },
+  {
+   "id": "hsv_p14",
+   "class": "Player",
+   "name": "HSV Player 14",
+   "birthYear": 1999,
+   "position": "FW"
+  },
+  {
+   "id": "hsv_p2",
+   "class": "Player",
+   "name": "HSV Player 2",
+   "birthYear": 1997,
+   "position": "DF"
+  },
+  {
+   "id": "hsv_p3",
+   "class": "Player",
+   "name": "HSV Player 3",
+   "birthYear": 1998,
+   "position": "DF"
+  },
+  {
+   "id": "hsv_p4",
+   "class": "Player",
+   "name": "HSV Player 4",
+   "birthYear": 1999,
+   "position": "DF"
+  },
+  {
+   "id": "hsv_p5",
+   "class": "Player",
+   "name": "HSV Player 5",
+   "birthYear": 2000,
+   "position": "DF"
+  },
+  {
+   "id": "hsv_p6",
+   "class": "Player",
+   "name": "HSV Player 6",
+   "birthYear": 2001,
+   "position": "DF"
+  },
+  {
+   "id": "hsv_p7",
+   "class": "Player",
+   "name": "HSV Player 7",
+   "birthYear": 2002,
+   "position": "MF"
+  },
+  {
+   "id": "hsv_p8",
+   "class": "Player",
+   "name": "HSV Player 8",
+   "birthYear": 2003,
+   "position": "MF"
+  },
+  {
+   "id": "hsv_p9",
+   "class": "Player",
+   "name": "HSV Player 9",
+   "birthYear": 2004,
+   "position": "MF"
+  },
+  {
+   "id": "hsv_r1",
+   "class": "Registration",
+   "shirtNumber": 1
+  },
+  {
+   "id": "hsv_r10",
+   "class": "Registration",
+   "shirtNumber": 10
+  },
+  {
+   "id": "hsv_r11",
+   "class": "Registration",
+   "shirtNumber": 11
+  },
+  {
+   "id": "hsv_r12",
+   "class": "Registration",
+   "shirtNumber": 12
+  },
+  {
+   "id": "hsv_r13",
+   "class": "Registration",
+   "shirtNumber": 13
+  },
+  {
+   "id": "hsv_r14",
+   "class": "Registration",
+   "shirtNumber": 14
+  },
+  {
+   "id": "hsv_r2",
+   "class": "Registration",
+   "shirtNumber": 2
+  },
+  {
+   "id": "hsv_r3",
+   "class": "Registration",
+   "shirtNumber": 3
+  },
+  {
+   "id": "hsv_r4",
+   "class": "Registration",
+   "shirtNumber": 4
+  },
+  {
+   "id": "hsv_r5",
+   "class": "Registration",
+   "shirtNumber": 5
+  },
+  {
+   "id": "hsv_r6",
+   "class": "Registration",
+   "shirtNumber": 6
+  },
+  {
+   "id": "hsv_r7",
+   "class": "Registration",
+   "shirtNumber": 7
+  },
+  {
+   "id": "hsv_r8",
+   "class": "Registration",
+   "shirtNumber": 8
+  },
+  {
+   "id": "hsv_r9",
+   "class": "Registration",
+   "shirtNumber": 9
+  },
+  {
+   "id": "lu_h96",
+   "class": "Lineup"
+  },
+  {
+   "id": "lu_hsv",
+   "class": "Lineup"
+  },
+  {
+   "id": "m1",
+   "class": "Match",
+   "round": 1,
+   "status": "FINISHED",
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "id": "m2",
+   "class": "Match",
+   "round": 2,
+   "status": "POSTPONED",
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "id": "ref1",
+   "class": "Referee",
+   "name": "Referee One"
+  },
+  {
+   "id": "st_h96",
+   "class": "Stadium",
+   "name": "HDI Arena",
+   "capacity": 49000
+  },
+  {
+   "id": "st_hsv",
+   "class": "Stadium",
+   "name": "Volksparkstadion",
+   "capacity": 57000
+  },
+  {
+   "id": "t1",
+   "class": "Transfer",
+   "fee": 2500000,
+   "window": "WINTER"
+  }
+ ],
+ "links": [
+  {
+   "association": "ClubGround",
+   "tenants": "h96",
+   "ground": "st_h96"
+  },
+  {
+   "association": "CompetitionClubs",
+   "competitions": "bundesliga",
+   "clubs": "h96"
+  },
+  {
+   "association": "ClubGround",
+   "tenants": "hsv",
+   "ground": "st_hsv"
+  },
+  {
+   "association": "CompetitionClubs",
+   "competitions": "bundesliga",
+   "clubs": "hsv"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "h96",
+   "registrations": "h96_r1"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "h96_p1",
+   "registrations": "h96_r1"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "h96",
+   "registrations": "h96_r2"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "h96_p2",
+   "registrations": "h96_r2"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "h96",
+   "registrations": "h96_r3"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "h96_p3",
+   "registrations": "h96_r3"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "h96",
+   "registrations": "h96_r4"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "h96_p4",
+   "registrations": "h96_r4"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "h96",
+   "registrations": "h96_r5"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "h96_p5",
+   "registrations": "h96_r5"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "h96",
+   "registrations": "h96_r6"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "h96_p6",
+   "registrations": "h96_r6"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "h96",
+   "registrations": "h96_r7"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "h96_p7",
+   "registrations": "h96_r7"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "h96",
+   "registrations": "h96_r8"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "h96_p8",
+   "registrations": "h96_r8"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "h96",
+   "registrations": "h96_r9"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "h96_p9",
+   "registrations": "h96_r9"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "h96",
+   "registrations": "h96_r10"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "h96_p10",
+   "registrations": "h96_r10"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "h96",
+   "registrations": "h96_r11"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "h96_p11",
+   "registrations": "h96_r11"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "h96",
+   "registrations": "h96_r12"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "h96_p12",
+   "registrations": "h96_r12"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "h96",
+   "registrations": "h96_r13"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "h96_p13",
+   "registrations": "h96_r13"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "h96",
+   "registrations": "h96_r14"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "h96_p14",
+   "registrations": "h96_r14"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "hsv",
+   "registrations": "hsv_r1"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "hsv_p1",
+   "registrations": "hsv_r1"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "hsv",
+   "registrations": "hsv_r2"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "hsv_p2",
+   "registrations": "hsv_r2"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "hsv",
+   "registrations": "hsv_r3"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "hsv_p3",
+   "registrations": "hsv_r3"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "hsv",
+   "registrations": "hsv_r4"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "hsv_p4",
+   "registrations": "hsv_r4"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "hsv",
+   "registrations": "hsv_r5"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "hsv_p5",
+   "registrations": "hsv_r5"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "hsv",
+   "registrations": "hsv_r6"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "hsv_p6",
+   "registrations": "hsv_r6"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "hsv",
+   "registrations": "hsv_r7"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "hsv_p7",
+   "registrations": "hsv_r7"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "hsv",
+   "registrations": "hsv_r8"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "hsv_p8",
+   "registrations": "hsv_r8"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "hsv",
+   "registrations": "hsv_r9"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "hsv_p9",
+   "registrations": "hsv_r9"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "hsv",
+   "registrations": "hsv_r10"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "hsv_p10",
+   "registrations": "hsv_r10"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "hsv",
+   "registrations": "hsv_r11"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "hsv_p11",
+   "registrations": "hsv_r11"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "hsv",
+   "registrations": "hsv_r12"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "hsv_p12",
+   "registrations": "hsv_r12"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "hsv",
+   "registrations": "hsv_r13"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "hsv_p13",
+   "registrations": "hsv_r13"
+  },
+  {
+   "association": "ClubRegistrations",
+   "club": "hsv",
+   "registrations": "hsv_r14"
+  },
+  {
+   "association": "PlayerRegistrations",
+   "player": "hsv_p14",
+   "registrations": "hsv_r14"
+  },
+  {
+   "association": "CompetitionMatches",
+   "competition": "bundesliga",
+   "matches": "m1"
+  },
+  {
+   "association": "MatchHome",
+   "homeMatches": "m1",
+   "home": "h96"
+  },
+  {
+   "association": "MatchAway",
+   "awayMatches": "m1",
+   "away": "hsv"
+  },
+  {
+   "association": "MatchVenue",
+   "hosted": "m1",
+   "venue": "st_h96"
+  },
+  {
+   "association": "MatchReferee",
+   "officiated": "m1",
+   "referee": "ref1"
+  },
+  {
+   "association": "MatchLineups",
+   "match": "m1",
+   "lineups": "lu_h96"
+  },
+  {
+   "association": "LineupClub",
+   "lineupsOf": "lu_h96",
+   "team": "h96"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_h96",
+   "starters": "h96_p1"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_h96",
+   "starters": "h96_p2"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_h96",
+   "starters": "h96_p3"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_h96",
+   "starters": "h96_p4"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_h96",
+   "starters": "h96_p5"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_h96",
+   "starters": "h96_p6"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_h96",
+   "starters": "h96_p7"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_h96",
+   "starters": "h96_p8"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_h96",
+   "starters": "h96_p9"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_h96",
+   "starters": "h96_p10"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_h96",
+   "starters": "h96_p11"
+  },
+  {
+   "association": "LineupBench",
+   "benchedIn": "lu_h96",
+   "bench": "h96_p12"
+  },
+  {
+   "association": "LineupBench",
+   "benchedIn": "lu_h96",
+   "bench": "h96_p13"
+  },
+  {
+   "association": "LineupBench",
+   "benchedIn": "lu_h96",
+   "bench": "h96_p14"
+  },
+  {
+   "association": "MatchLineups",
+   "match": "m1",
+   "lineups": "lu_hsv"
+  },
+  {
+   "association": "LineupClub",
+   "lineupsOf": "lu_hsv",
+   "team": "hsv"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_hsv",
+   "starters": "hsv_p1"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_hsv",
+   "starters": "hsv_p2"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_hsv",
+   "starters": "hsv_p3"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_hsv",
+   "starters": "hsv_p4"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_hsv",
+   "starters": "hsv_p5"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_hsv",
+   "starters": "hsv_p6"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_hsv",
+   "starters": "hsv_p7"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_hsv",
+   "starters": "hsv_p8"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_hsv",
+   "starters": "hsv_p9"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_hsv",
+   "starters": "hsv_p10"
+  },
+  {
+   "association": "LineupStarters",
+   "startedIn": "lu_hsv",
+   "starters": "hsv_gk2"
+  },
+  {
+   "association": "LineupBench",
+   "benchedIn": "lu_hsv",
+   "bench": "hsv_p12"
+  },
+  {
+   "association": "LineupBench",
+   "benchedIn": "lu_hsv",
+   "bench": "hsv_p13"
+  },
+  {
+   "association": "LineupBench",
+   "benchedIn": "lu_hsv",
+   "bench": "hsv_p14"
+  },
+  {
+   "association": "MatchEvents",
+   "eventOf": "m1",
+   "events": "e1"
+  },
+  {
+   "association": "EventPlayer",
+   "eventsOf": "e1",
+   "player": "h96_p10"
+  },
+  {
+   "association": "MatchEvents",
+   "eventOf": "m1",
+   "events": "e2"
+  },
+  {
+   "association": "EventPlayer",
+   "eventsOf": "e2",
+   "player": "hsv_p10"
+  },
+  {
+   "association": "MatchEvents",
+   "eventOf": "m1",
+   "events": "e3"
+  },
+  {
+   "association": "EventPlayer",
+   "eventsOf": "e3",
+   "player": "h96_p11"
+  },
+  {
+   "association": "MatchEvents",
+   "eventOf": "m1",
+   "events": "e4"
+  },
+  {
+   "association": "EventPlayer",
+   "eventsOf": "e4",
+   "player": "hsv_p4"
+  },
+  {
+   "association": "TransferPlayer",
+   "transfers": "t1",
+   "transferred": "hsv_p8"
+  },
+  {
+   "association": "TransferFrom",
+   "outgoing": "t1",
+   "fromClub": "hsv"
+  },
+  {
+   "association": "TransferTo",
+   "incoming": "t1",
+   "toClub": "hsv"
+  },
+  {
+   "association": "CompetitionMatches",
+   "competition": "bundesliga",
+   "matches": "m2"
+  },
+  {
+   "association": "MatchHome",
+   "homeMatches": "m2",
+   "home": "hsv"
+  },
+  {
+   "association": "MatchAway",
+   "awayMatches": "m2",
+   "away": "hsv"
+  },
+  {
+   "association": "MatchVenue",
+   "hosted": "m2",
+   "venue": "st_hsv"
+  },
+  {
+   "association": "MatchReferee",
+   "officiated": "m2",
+   "referee": "ref1"
+  }
+ ]
+}

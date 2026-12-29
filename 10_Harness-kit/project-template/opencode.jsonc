@@ -1,0 +1,38 @@
+// OpenCode configuration for the course project (OpenCode v2 format, OpenCode v2 format).
+// AGENTS.md and the skills in .agents/skills/ are found automatically.
+// Diagram of the three routes: 03_Tutorials/img/model-routes.svg
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  // ---- 1. Which model? Keep ONE "model" line (see T0) -----------------------------------------
+  // A  Local model on your laptop (Ollama). Models are discovered automatically.
+  "model": "ollama/gpt-oss:20b",
+  // B  OpenRouter (cloud). Set OPENROUTER_API_KEY, or run /connect in OpenCode.
+  //    Pick a model id with tool support on openrouter.ai/models, e.g. one ending in ":free".
+  // "model": "openrouter/<model-id>",
+  // C  Course GPU server at HVL: not available yet. The teacher will announce it if it opens.
+
+  "providers": {
+    // Empty for routes A and B: Ollama and OpenRouter are built in.
+  },
+
+  // ---- 2. What may the agent do without asking? Last matching rule wins; no match = ask --------
+  "permissions": [
+    { "action": "shell", "resource": "*", "effect": "ask" },
+    { "action": "shell", "resource": "python ../mde_tools/cli.py *", "effect": "allow" },
+    { "action": "shell", "resource": "git status *", "effect": "allow" },
+    { "action": "shell", "resource": "git push *", "effect": "deny" },
+    { "action": "skill", "resource": "*", "effect": "allow" }
+  ],
+
+  // ---- 3. Modelling tools (from T2) ---------------------------------------------------------------
+  "mcp": {
+    "servers": {
+      "mde-tools": {
+        "type": "local",
+        "command": ["python", "../mde_tools/server.py"]
+        // "disabled": true      // switch the tools off (Friday's experiment, config A)
+      }
+    }
+  }
+}

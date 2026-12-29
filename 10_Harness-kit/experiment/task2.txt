@@ -1,0 +1,1 @@
+Using models/football.mm.json, write OCL invariants for requirements 4 and 9 in models/constraints.ocl. For each invariant, create one model where it must hold and one where it must be violated, and check both with check_ocl. Report a table: requirement, invariant, positive test, negative test, result.

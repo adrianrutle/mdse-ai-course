@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Calibri, Carlito, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6B7C73"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="660" fill="#FFFFFF"/>
+  <text x="600" y="40" text-anchor="middle" font-size="28" font-weight="700" fill="#0E3B2C" font-family="Cambria, Caladea, Georgia, serif">One harness, three ways to get a model</text>
+
+  <!-- Student laptop -->
+  <rect x="30" y="80" width="430" height="540" rx="16" fill="#EEF4F0" stroke="#1F8A5B" stroke-width="2"/>
+  <text x="50" y="114" font-size="22" font-weight="700" fill="#0E3B2C">Your laptop</text>
+  <rect x="55" y="132" width="380" height="250" rx="12" fill="#0E3B2C"/>
+  <text x="75" y="166" font-size="22" font-weight="700" fill="#FFFFFF">OpenCode – the harness</text>
+  <text x="75" y="196" font-size="17" fill="#A9D8BE">loop · tools · permissions · sessions</text>
+  <rect x="75" y="214" width="340" height="38" rx="8" fill="#1F8A5B"/>
+  <text x="90" y="239" font-size="17" fill="#FFFFFF">AGENTS.md – project rules</text>
+  <rect x="75" y="260" width="340" height="38" rx="8" fill="#1F8A5B"/>
+  <text x="90" y="285" font-size="17" fill="#FFFFFF">.agents/skills – how-to, on demand</text>
+  <rect x="75" y="306" width="340" height="38" rx="8" fill="#1F8A5B"/>
+  <text x="90" y="331" font-size="17" fill="#FFFFFF">mde-tools (MCP) – model checks</text>
+  <text x="75" y="368" font-size="16" fill="#A9D8BE">opencode.jsonc decides which model is used</text>
+
+  <!-- Route A inside laptop -->
+  <rect x="55" y="440" width="380" height="160" rx="12" fill="#FFFFFF" stroke="#F2B705" stroke-width="3"/>
+  <circle cx="85" cy="472" r="18" fill="#F2B705"/>
+  <text x="85" y="479" text-anchor="middle" font-size="20" font-weight="700" fill="#1B1F1C">A</text>
+  <text x="115" y="479" font-size="21" font-weight="700" fill="#0E3B2C">Local model – Ollama</text>
+  <text x="75" y="512" font-size="17" fill="#1B1F1C">gpt-oss:20b (16 GB) · qwen3-coder:30b (24 GB+)</text>
+  <text x="75" y="538" font-size="17" fill="#1B1F1C">Free · offline · private</text>
+  <text x="75" y="564" font-size="17" fill="#6B7C73">Needs RAM; slow on weak laptops</text>
+  <text x="75" y="588" font-size="15" fill="#6B7C73" font-family="Courier New, monospace">localhost:11434</text>
+  <line x1="245" y1="384" x2="245" y2="436" stroke="#6B7C73" stroke-width="3" marker-end="url(#ah)"/>
+
+  <!-- Route B: OpenRouter -->
+  <rect x="640" y="80" width="530" height="200" rx="16" fill="#FFFFFF" stroke="#2E6F95" stroke-width="3"/>
+  <circle cx="672" cy="114" r="18" fill="#2E6F95"/>
+  <text x="672" y="121" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">B</text>
+  <text x="702" y="121" font-size="21" font-weight="700" fill="#0E3B2C">OpenRouter – cloud</text>
+  <text x="662" y="156" font-size="17" fill="#1B1F1C">Many open and closed models behind one API key</text>
+  <text x="662" y="182" font-size="17" fill="#1B1F1C">Own account; free models with daily limits, or pay per use</text>
+  <text x="662" y="208" font-size="17" fill="#6B7C73">Needs internet; free tiers may log prompts</text>
+  <text x="662" y="234" font-size="17" fill="#6B7C73">Use for course work only, not private data</text>
+  <text x="662" y="262" font-size="15" fill="#6B7C73" font-family="Courier New, monospace">OPENROUTER_API_KEY</text>
+
+  <!-- Route C: course server -->
+  <rect x="640" y="320" width="530" height="300" rx="16" fill="#FFFFFF" stroke="#D64541" stroke-width="3"/>
+  <circle cx="672" cy="354" r="18" fill="#D64541"/>
+  <text x="672" y="361" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="702" y="361" font-size="21" font-weight="700" fill="#0E3B2C">Course server – not open yet</text>
+  <rect x="662" y="380" width="486" height="56" rx="10" fill="#FBE9E8"/>
+  <text x="680" y="404" font-size="17" font-weight="700" fill="#1B1F1C">HVL GPU server</text>
+  <text x="680" y="426" font-size="16" fill="#1B1F1C">may open later as a backup</text>
+  <line x1="905" y1="438" x2="905" y2="462" stroke="#6B7C73" stroke-width="3" marker-end="url(#ah)"/>
+  <rect x="662" y="466" width="486" height="56" rx="10" fill="#FBE9E8"/>
+  <text x="680" y="490" font-size="17" font-weight="700" fill="#1B1F1C">Not available at course start</text>
+  <text x="680" y="512" font-size="16" fill="#1B1F1C">the teacher announces it if it opens</text>
+  <text x="662" y="556" font-size="17" fill="#1B1F1C">Use route A or B</text>
+  <text x="662" y="582" font-size="17" fill="#6B7C73">&#160;</text>
+  <text x="662" y="606" font-size="15" fill="#6B7C73" font-family="Courier New, monospace">&#160;</text>
+
+  <!-- arrows from OpenCode to B and C -->
+  <line x1="437" y1="200" x2="634" y2="180" stroke="#6B7C73" stroke-width="3" marker-end="url(#ah)"/>
+  <line x1="437" y1="300" x2="634" y2="430" stroke="#6B7C73" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="520" y="178" text-anchor="middle" font-size="15" fill="#6B7C73">HTTPS</text>
+  <text x="560" y="352" text-anchor="middle" font-size="15" fill="#6B7C73">HTTPS + key</text>
+
+  <text x="600" y="648" text-anchor="middle" font-size="16" font-style="italic" fill="#1F8A5B">Try A first, then B. Same API everywhere: switching route changes one line in opencode.jsonc.</text>
+</svg>

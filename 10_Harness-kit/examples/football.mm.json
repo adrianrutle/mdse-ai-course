@@ -1,0 +1,83 @@
+{
+  "name": "FootballCompetition",
+  "enums": {
+    "Position": ["GK", "DF", "MF", "FW"],
+    "MatchStatus": ["SCHEDULED", "LIVE", "FINISHED", "POSTPONED"],
+    "CardColor": ["YELLOW", "RED"],
+    "Window": ["SUMMER", "WINTER"]
+  },
+  "classes": {
+    "Season": {
+      "attributes": {"label": "String"},
+      "references": {
+        "competitions": {"type": "Competition", "lower": 0, "upper": -1, "containment": true},
+        "clubs": {"type": "Club", "lower": 0, "upper": -1, "containment": true},
+        "stadiums": {"type": "Stadium", "lower": 0, "upper": -1, "containment": true},
+        "players": {"type": "Player", "lower": 0, "upper": -1, "containment": true},
+        "referees": {"type": "Referee", "lower": 0, "upper": -1, "containment": true},
+        "transfers": {"type": "Transfer", "lower": 0, "upper": -1, "containment": true}
+      }
+    },
+    "Competition": {
+      "abstract": true,
+      "attributes": {"name": "String"},
+      "references": {
+        "clubs": {"type": "Club", "lower": 2, "upper": -1},
+        "matches": {"type": "Match", "lower": 0, "upper": -1, "containment": true}
+      }
+    },
+    "League": {"super": ["Competition"], "attributes": {"rounds": "Integer"}},
+    "Cup": {"super": ["Competition"], "attributes": {"hasExtraTime": "Boolean"}},
+    "Club": {
+      "attributes": {"name": "String", "city": "String"},
+      "references": {
+        "ground": {"type": "Stadium", "lower": 1, "upper": 1},
+        "registrations": {"type": "Registration", "lower": 0, "upper": -1, "containment": true}
+      }
+    },
+    "Stadium": {"attributes": {"name": "String", "capacity": "Integer"}},
+    "Player": {"attributes": {"name": "String", "birthYear": "Integer", "position": "Position"}},
+    "Registration": {
+      "attributes": {"shirtNumber": "Integer"},
+      "references": {"player": {"type": "Player", "lower": 1, "upper": 1}}
+    },
+    "Transfer": {
+      "attributes": {"fee": "Integer", "window": "Window"},
+      "references": {
+        "player": {"type": "Player", "lower": 1, "upper": 1},
+        "fromClub": {"type": "Club", "lower": 1, "upper": 1},
+        "toClub": {"type": "Club", "lower": 1, "upper": 1}
+      }
+    },
+    "Referee": {"attributes": {"name": "String"}},
+    "Match": {
+      "attributes": {"round": "Integer", "status": "MatchStatus", "homeGoals": "Integer", "awayGoals": "Integer"},
+      "references": {
+        "home": {"type": "Club", "lower": 1, "upper": 1},
+        "away": {"type": "Club", "lower": 1, "upper": 1},
+        "venue": {"type": "Stadium", "lower": 1, "upper": 1},
+        "referee": {"type": "Referee", "lower": 1, "upper": 1},
+        "lineups": {"type": "Lineup", "lower": 0, "upper": 2, "containment": true},
+        "events": {"type": "MatchEvent", "lower": 0, "upper": -1, "containment": true}
+      }
+    },
+    "Lineup": {
+      "references": {
+        "team": {"type": "Club", "lower": 1, "upper": 1},
+        "starters": {"type": "Player", "lower": 0, "upper": 11},
+        "bench": {"type": "Player", "lower": 0, "upper": 9}
+      }
+    },
+    "MatchEvent": {
+      "abstract": true,
+      "attributes": {"minute": "Integer"},
+      "references": {"player": {"type": "Player", "lower": 1, "upper": 1}}
+    },
+    "Goal": {"super": ["MatchEvent"], "attributes": {"ownGoal": "Boolean"}},
+    "Card": {"super": ["MatchEvent"], "attributes": {"color": "CardColor"}},
+    "Substitution": {
+      "super": ["MatchEvent"],
+      "references": {"playerIn": {"type": "Player", "lower": 1, "upper": 1}}
+    }
+  }
+}

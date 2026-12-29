@@ -1,0 +1,6 @@
+# Harness kit – tested 4 Dec 2026 with Python 3.13
+
+mcp>=1.10           # Model Context Protocol (server and client); tested with 2.3.0
+besser>=8.11        # B-UML, used by check_ocl
+bocl>=1.0.4         # B-OCL interpreter, used by check_ocl
+pytest>=8

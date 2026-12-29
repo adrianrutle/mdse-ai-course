@@ -1,0 +1,1 @@
+Read docs/requirements.md. Create a metamodel for requirements 1-10 in models/football.mm.json, using the JSON metamodel format. Lint it and fix all errors. Then write a small example model for one match in models/round1-example.model.json and check that it conforms. Report what you checked and the results.

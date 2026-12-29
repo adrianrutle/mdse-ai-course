@@ -1,0 +1,1 @@
+The file verification/league_rules_llm.als is an Alloy specification of requirements 6, 7, 9 and 10 in docs/requirements.md. It contains faults. Find them with the Alloy analyser (run_alloy): for each requirement, write a run command for a situation the requirement forbids, and report every one that finds an instance. Propose a fix for each fault.

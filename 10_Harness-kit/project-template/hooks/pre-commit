@@ -1,0 +1,8 @@
+#!/bin/sh
+# Gate: no commit while any metamodel or model in models/ has errors.
+# Install:  cp hooks/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
+# This is a "sensor" in the harness: it stops the agent (and you) from committing broken models.
+python ../mde_tools/cli.py all models/ || {
+  echo "pre-commit: model checks failed – fix the models before committing." >&2
+  exit 1
+}
