@@ -1,4 +1,4 @@
--- "LLM-generated" Alloy specification of the football rules (Lab 3 handout).
+-- "LLM-generated" Alloy specification of the football rules (T3 handout).
 -- Prompt used: "Write an Alloy 6 specification of requirements 6, 7, 9 and 10 of this text."
 -- The output looks plausible. It is not correct. Your job: find out where, and prove it
 -- with a counterexample or an instance from the Analyzer.

@@ -3,5 +3,3 @@ __pycache__/
 *.pyc
 .DS_Store
 .pytest_cache/
-10_Harness-kit/experiment/runs/*
-!10_Harness-kit/experiment/runs/.keep

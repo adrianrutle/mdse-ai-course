@@ -57,9 +57,11 @@ def check_ocl(metamodel_path: str, model_path: str, invariants: list[str]) -> st
 
 @mcp.tool()
 def run_alloy(als_path: str, command: str | None = None) -> str:
-    """Run the Alloy Analyzer on a .als file. Without 'command' the default command runs; give its name or
-    index to run another. A 'run' that finds no instance means the facts are inconsistent or too strict;
-    a 'check' that finds a counterexample means the assertion does not follow from the facts."""
+    """Run the Alloy Analyzer on a .als file. Without 'command' all commands run; give a command's name
+    to run only that one. Output: one line per command, SAT (an instance or counterexample was found, shown
+    below) or UNSAT (none within the scope). A 'run' with UNSAT means the facts forbid the situation – or
+    the scope is too small for any instance: check that 'run Example' (or similar) is SAT with the same scope.
+    A 'check' with SAT means the assertion does not follow from the facts."""
     from alloy_run import run_alloy as _run
     return _run(als_path, command)
 

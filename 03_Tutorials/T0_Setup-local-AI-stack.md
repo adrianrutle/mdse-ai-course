@@ -20,17 +20,26 @@ OpenCode is the **harness**: it runs the loop, the tools and the permissions on 
 Try **A first, then B.** A course GPU server at HVL (route C in the figure) is not open at the
 start of the course; the teacher will tell you if it opens.
 
-## 0. Get the course material (5 min)
+## 0. Get the course material: fork and clone (10 min)
 
-All course material is in one GitHub repository. Clone it (or fork it first if you want your own
-copy on GitHub – you cannot push to the course repository):
+All course material is in one GitHub repository. You work in **your own fork** of it: you can push
+your work there, and you cannot push to the course repository.
+
+1. Open https://github.com/adrianrutle/mdse-ai-course, press **Fork**, and create the fork under
+   your own GitHub account. (Pairs: one of you forks and adds the other as a collaborator under
+   *Settings → Collaborators*.)
+2. Clone **your fork** and connect it to the course repository, so that you can get updates:
 
 ```
-git clone https://github.com/adrianrutle/mdse-ai-course.git
+git clone https://github.com/<your-github-name>/mdse-ai-course.git
 cd mdse-ai-course
+git remote add upstream https://github.com/adrianrutle/mdse-ai-course.git
 ```
 
-Get updates later with `git pull` in the same folder.
+**Getting updates from the teacher** (corrections, new files): press *Sync fork* on your fork's
+GitHub page and then `git pull`, or in the terminal `git pull upstream main`. Your own work lives in
+folders the course repository never has (such as `10_Harness-kit/football/`), so updates do not
+collide with it.
 
 ## 1. What you need on every route (15 min)
 
@@ -142,7 +151,7 @@ export ALLOY_JAR=~/tools/alloy.jar
 
 ## Done when
 
-- [ ] You have cloned the course repository
+- [ ] You have forked the course repository and cloned your fork
 - [ ] `python -m pytest tests -q` in the kit shows 7 passed
 - [ ] OpenCode answered the smoke-test question **by running a command**
 - [ ] You know your route (A or B) and the model name you use

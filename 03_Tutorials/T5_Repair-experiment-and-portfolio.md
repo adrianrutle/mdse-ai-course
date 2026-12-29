@@ -7,7 +7,7 @@
 
 ## Why
 
-Two last questions for the week:
+Two last questions:
 
 1. **Repair.** Inconsistent models are normal – several authors, evolution, LLM output. An agent will
    happily "repair" a model so that every constraint holds. But *valid* is not enough: is the repair

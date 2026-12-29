@@ -18,13 +18,13 @@ Two tools catch that:
 - **Alloy** (L3): a bounded analyser searches *all* small instances. It finds what your tests did not
   think of – and what OCL cannot express at all.
 
-Today the agent writes the constraints and the Alloy; you specify first and judge after.
+In this tutorial the agent writes the constraints and the Alloy; you specify first and judge after.
 
 Before you start: T2 is done. For Alloy you need Java 17+ and the Alloy jar (T0, section 4):
 `java -version` and `echo $ALLOY_JAR` must both answer. **Set `ALLOY_JAR` before you start OpenCode** –
 the MCP server only sees variables that exist when OpenCode starts.
 
-So that everybody gets comparable results, today you work on the **reference metamodel** and a model
+So that everybody gets comparable results, in this tutorial you work on the **reference metamodel** and a model
 of round 1 **with planted faults**. Your own metamodel comes back in the capstone.
 
 ```
@@ -133,9 +133,22 @@ command for the forbidden situation at the end of the file. If the analyser find
 specification allows something the requirement forbids – a fault.
 
 ```alloy
-run SelfMatch     { some m: Match | m.home = m.away }                    for 4
-run TwoKeepers    { some l: Lineup | #(l.starters & pos.GK) > 1 }        for 4
-run OnBenchAndPitch { some l: Lineup | some l.starters & l.bench }       for 4
+run SelfMatch       { some m: Match | m.home = m.away }              for 2 Club, 2 Round, 4 Match, 8 Player, 4 Lineup, 4 Event, 8 Int
+run TwoKeepers      { some l: Lineup | #(l.starters & pos.GK) > 1 }  for 2 Club, 2 Round, 4 Match, 8 Player, 4 Lineup, 4 Event, 8 Int
+run OnBenchAndPitch { some l: Lineup | some l.starters & l.bench }   for 2 Club, 2 Round, 4 Match, 8 Player, 4 Lineup, 4 Event, 8 Int
+```
+
+**Choose the scope with care.** "No instance" only means "none within the scope". With 3 starters
+per lineup, two clubs already need at least 6 players; with `for 4` (at most 4 players) a correct
+specification has no instances at all, and every `run` says "no instance" – which proves nothing.
+Use a scope at least as large as the one in `run Example`.
+
+Some faults show the other way round: a situation the requirements **allow** that the specification
+forbids (over-constraining). For those, write a `run` for the allowed situation and expect an
+instance – e.g. *a substitute scores*:
+
+```alloy
+run SubScores { some g: Goal | no l: Lineup | l.match = g.ofMatch and g.player in l.starters } for 2 Club, 2 Round, 4 Match, 8 Player, 4 Lineup, 4 Event, 8 Int
 ```
 
 **Check:** run them, either with the agent
@@ -145,11 +158,12 @@ run OnBenchAndPitch { some l: Lineup | some l.starters & l.bench }       for 4
 > specification allows it. Do not fix anything yet.
 
 or yourself (`python ../mde_tools/alloy_run.py verification/league_rules_llm.als SelfMatch`, or paste the
-file into the Alloy app or alloy4fun.inesctec.pt and press *Execute*).
+file into the Alloy app or alloy4fun.inesctec.pt and press *Execute*). The tool prints one line per
+command: **SAT** = an instance was found (shown below the line), **UNSAT** = no instance in the scope.
 
 **Justify and fix:** in `notes/T3-notes.md`, a table: fault · line · requirement · how you exposed it ·
-fix. Fix the faults in a copy, `verification/rules.als`, and show that your `run` commands now find
-**no** instance – and that `run Example` still finds one (otherwise the facts are inconsistent, and an
+fix. Fix the faults in a copy, `verification/rules.als`, and show that your "forbidden" `run` commands
+now find **no** instance, your "allowed" ones (like `SubScores`) find one – and that `run Example` still finds one (otherwise the facts are inconsistent, and an
 inconsistent specification "passes" every check).
 
 **Done when** you have found at least four faults, each with the command that exposes it, and
@@ -158,7 +172,7 @@ inconsistent specification "passes" every check).
 ### If it goes wrong
 
 - **`ALLOY_JAR is not set`** – set it, then *restart OpenCode*. Or use the Alloy app / alloy4fun.
-- **Timeouts** – make the scope smaller (`for 3`).
+- **Timeouts** – make the scope a little smaller, but keep it large enough for an instance to exist (`run Example` must still find one).
 - **A `run` finds nothing in the original file** – either that rule is right, or the facts are so
   strict that nothing is possible. Check with `run Example`.
 

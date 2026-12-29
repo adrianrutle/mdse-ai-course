@@ -35,7 +35,7 @@ few gaps and one ambiguity on purpose.
 12. The **league table** ranks clubs by points (3 for a win, 1 for a draw), then goal difference,
     then goals scored.
 
-## What students produce from this text over the week
+## What students produce from this text in the course
 
 | Day | Artefact | Who writes it | What students do (tutorial) |
 | --- | --- | --- | --- |

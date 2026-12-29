@@ -7,7 +7,7 @@ Each step ends with **Done when** – check it, then go on without waiting for o
 
 ## Why
 
-Yesterday the agent read files and ran commands. Today it designs a **metamodel** for the case – and
+In T1 the agent read files and ran commands. Now it designs a **metamodel** for the case – and
 you decide whether it is any good. Two things make that possible:
 
 1. **Tools that check models** (the *sensors* of your harness): a linter for metamodels and a
@@ -16,7 +16,7 @@ you decide whether it is any good. Two things make that possible:
 2. **Your own design** from the bridge step of T1. Tools find *errors*; they do not find a *bad
    design*. For that you need a second opinion – yours.
 
-The loop of the week, for the first time in full: **specify** (your sketch) → **generate** (the
+The loop of the course, for the first time in full: **specify** (your sketch) → **generate** (the
 agent's metamodel) → **check** (tools and quality criteria) → **justify** (your decisions).
 
 Before you start: T1 is done, and `notes/my-metamodel.jpg` (your sketch, made without AI) is in your

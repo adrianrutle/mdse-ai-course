@@ -9,8 +9,8 @@ Each step ends with **Done when** – check it, then go on without waiting for o
 
 An AI coding agent is **a model plus a harness**. The model only produces text. The harness – the
 loop that runs tools, the permissions, the project rules, the skills – decides what the agent can do
-and how well it does it. Today you look inside a real harness, OpenCode, and start shaping it.
-The rest of the week you make it model-aware.
+and how well it does it. In this tutorial you look inside a real harness, OpenCode, and start shaping it.
+In T2–T5 you make it model-aware.
 
 ![Ways to get a model](img/model-routes.png)
 
@@ -24,7 +24,11 @@ cp -r project-template football
 cd football
 mkdir -p docs notes models verification
 cp ../../04_Case-league/case-description.md docs/requirements.md
+git add -A . && git commit -m "T1: project created" && git push
 ```
+
+`football/` is your project for the rest of the course. It lives in your fork: commit and push it
+whenever you finish a step (`git add -A . && git commit -m "…" && git push`, from `football/`).
 
 Open `opencode.jsonc`. Keep the `"model"` line for **your** route and comment out the others.
 
@@ -120,7 +124,7 @@ it decides.
 
 ## Core 6 – Save the evidence (5 min)
 
-Export the session (`/export`). This week every claim like *“the agent verified X”* must be visible
+Export the session (`/export`). From now on, every claim like *“the agent verified X”* must be visible
 as a tool call in an exported session.
 
 ## Extension A – Compare two routes or two models (20 min)
@@ -141,7 +145,7 @@ OpenCode supports custom commands. Find in the docs how to add one, and make `/c
 
 ## Bridge to T2 – your own metamodel sketch (20 min, without AI)
 
-Tomorrow the agent designs a metamodel for the case. To judge it, you need your own first.
+In T2 the agent designs a metamodel for the case. To judge it, you need your own first.
 On paper, or in any drawing tool, sketch a metamodel for requirements 1–10 in `docs/requirements.md`:
 classes, attributes, references with multiplicities, which references are containment, and the
 enumerations. **Do not use AI for this.** Take a photo and save it as `notes/my-metamodel.jpg` (or
@@ -155,8 +159,8 @@ How do you tell a league from a cup?
 - `football/` with your `opencode.jsonc` changes, your AGENTS.md rule and your skill
 - the exported sessions from Core 2 and Core 5
 - `T1-notes.md`: the table and answers from Core 2, and two sentences: *which part of the harness
-  made the biggest difference today?*
+  made the biggest difference in this tutorial?*
 - `notes/my-metamodel.jpg` (bridge to T2)
 
 All of this is part A of your final portfolio (`05_Portfolio/Portfolio-brief.md`) – keep it in the
-project folder.
+project folder, committed and pushed to your fork.

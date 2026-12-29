@@ -1,8 +1,23 @@
 #!/bin/sh
-# Gate: no commit while any metamodel or model in models/ has errors.
-# Install:  cp hooks/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
+# Gate: no commit while a metamodel or model has errors.
 # This is a "sensor" in the harness: it stops the agent (and you) from committing broken models.
-python ../mde_tools/cli.py all models/ || {
+#
+# Install once in your fork (from your project folder, e.g. 10_Harness-kit/football):
+#   cp hooks/pre-commit "$(git rev-parse --git-path hooks)/pre-commit"
+#   chmod +x "$(git rev-parse --git-path hooks)/pre-commit"
+#
+# It checks every project folder next to mde_tools/ that contains a file called .mde-gate
+# (the project template has one; delete it in a project that should not be gated).
+ROOT=$(git rev-parse --show-toplevel)
+status=0
+for gate in "$ROOT"/10_Harness-kit/*/.mde-gate; do
+  [ -e "$gate" ] || continue
+  project=$(dirname "$gate")
+  [ -d "$project/models" ] || continue
+  echo "pre-commit: checking $(basename "$project")/models"
+  (cd "$project" && python ../mde_tools/cli.py all models/) || status=1
+done
+if [ $status -ne 0 ]; then
   echo "pre-commit: model checks failed – fix the models before committing." >&2
   exit 1
-}
+fi

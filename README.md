@@ -38,7 +38,7 @@ Lecture slides are on Canvas (DAT355) or shared by the teacher (Hannover).
 
 ## Rules
 
-- You can clone and fork this repository, but not push to it. Keep your own work in your fork or
-  your own repository.
+- **Fork** this repository and work in your fork (T0, step 0). You cannot push to the course
+  repository; you push your work to your fork. Get the teacher's updates with *Sync fork*.
 - Use free cloud models for course work only – no private data.
 - Questions and errors in the material: tell the teacher, or open an issue.

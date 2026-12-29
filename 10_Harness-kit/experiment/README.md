@@ -1,4 +1,4 @@
-# Friday experiment – does the MDE harness help?
+# The harness experiment – does the MDE harness help?
 
 Same model, same tasks, three harness configurations. Used in T5.
 
@@ -18,7 +18,7 @@ for c in A B C; do
   cp ../04_Case-league/case-description.md exp-$c/docs/requirements.md
   cp ../04_Case-league/starter/league_rules_llm.als exp-$c/verification/
 done
-rm exp-A/AGENTS.md exp-B/AGENTS.md
+rm exp-A/AGENTS.md exp-B/AGENTS.md exp-A/.mde-gate exp-B/.mde-gate
 ```
 
 Then edit `opencode.jsonc` in each:
@@ -26,7 +26,7 @@ Then edit `opencode.jsonc` in each:
 - `exp-A`: in `mcp.servers.mde-tools` add `"disabled": true`; in `permissions` add
   `{ "action": "skill", "resource": "*", "effect": "deny" }` as the **last** rule.
 - `exp-B`: only the `skill` deny rule.
-- `exp-C`: nothing; also install the gate: `git init && cp hooks/pre-commit .git/hooks/ && chmod +x .git/hooks/pre-commit`.
+- `exp-C`: nothing. Its gate is the hook you installed in T4 (it checks `exp-C` because it has a `.mde-gate` file); A and B have no `.mde-gate`, so they are not gated.
 
 All three folders sit next to `mde_tools/`, so the server path `../mde_tools/server.py` works.
 

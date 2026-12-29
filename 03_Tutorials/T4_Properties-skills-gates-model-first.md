@@ -11,8 +11,8 @@ One prompt gives you a league-table generator. Should you trust it? Reading ever
 answer; **properties** are (L4): statements that must hold for *every* input – sums that must add up,
 changes to the input whose effect you know – checked by tests on many inputs.
 
-And you should not have to tell the agent all of this every time. Today you turn what you did by hand
-on Tuesday and Wednesday into a **harness** that makes the agent do it by itself:
+And you should not have to tell the agent all of this every time. In this tutorial you turn what you did by hand
+in T2 and T3 into a **harness** that makes the agent do it by itself:
 
 | Harness part | Kind | What it does |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ on Tuesday and Wednesday into a **harness** that makes the agent do it by itself
 | Permissions | enforcement | what the agent may do at all |
 
 **Key idea:** every time the agent slips, add a guide or a sensor – not a longer prompt. Keep a
-**harness changelog** from today on; it goes into your portfolio (part C).
+**harness changelog** from now on; it goes into your portfolio (part C).
 
 Before you start: T3 is done. Create `docs/harness-changelog.md` with one line per change:
 *date · what the agent did wrong · what you changed in the harness · did it help?*
@@ -83,16 +83,22 @@ that it is loaded **without** you naming it (a `skill` tool call in the session)
 The hook in `hooks/pre-commit` runs the model checks before every commit and stops the commit if they
 fail – also when the agent makes the commit.
 
+You already commit to your fork (T1). Install the hook in your clone of the fork – from `football/`:
+
 ```
-git init
-git add -A && git commit -m "Before T4"           # first commit
-cp hooks/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
+git add -A . && git commit -m "Before T4"
+cp hooks/pre-commit "$(git rev-parse --git-path hooks)/pre-commit"
+chmod +x "$(git rev-parse --git-path hooks)/pre-commit"
 ```
+
+The hook checks every project next to `mde_tools/` that has a file `.mde-gate` (your project got one
+from the template). Do **not** run `git init` inside `football/` – it is already part of your fork.
 
 Break a model (an unknown type in `models/football.mm.json`) and try to commit:
 
 ```
 git commit -am "broken"
+# pre-commit: checking football/models
 # football.mm.json: 1 error(s), 0 warning(s)
 # pre-commit: model checks failed – fix the models before committing.
 ```
@@ -104,7 +110,8 @@ Undo the break (`git checkout models/football.mm.json`).
 ### If it goes wrong
 
 - **`Please tell me who you are`** – `git config user.name "…"` and `git config user.email "…"`.
-- **The hook does not run** – check `ls -l .git/hooks/pre-commit` (must be executable).
+- **The hook does not run** – check `ls -l "$(git rev-parse --git-path hooks)/pre-commit"` (must be executable), and that `football/.mde-gate` exists.
+- **`python: command not found` or `ModuleNotFoundError` in the hook** – commit from a terminal where the kit's environment is active (`source ../.venv/bin/activate`).
 - **The hook fails on files from T3's tests** – `cli.py all` only checks the top level of `models/`; test
   models in `models/tests/` are not included. Fine.
 
